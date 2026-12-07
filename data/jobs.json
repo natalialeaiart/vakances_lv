@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06 10:56",
- "today": "2026-12-06",
+ "updated": "2026-12-07 11:54",
+ "today": "2026-12-07",
  "archive_days": 30,
  "source_counts": {
-  "cv.lv": 1766,
-  "cvmarket.lv": 1439,
-  "ss.lv": 230
+  "cv.lv": 1754,
+  "cvmarket.lv": 1429,
+  "ss.lv": 231
  },
  "groups": [
   {
@@ -38,6 +38,276 @@
   }
  ],
  "jobs": [
+  {
+   "id": "cv-1688899",
+   "title": "Klientu atbalsta speciālists/e",
+   "url": "https://www.cv.lv/lv/vacancy/1688899",
+   "company": "The Octella",
+   "location": "Rīga",
+   "description": "bonusi",
+   "source": "CV.lv",
+   "posted": "2026-12-07",
+   "expires": "2027-01-07",
+   "remote_type": "ON_SITE",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "support"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cv-1688893",
+   "title": "B2B Sales Manager (SaaS)",
+   "url": "https://www.cv.lv/lv/vacancy/1688893",
+   "company": "IT Camp",
+   "location": "Rīga",
+   "description": "Profymarket is an AI-driven B2B SaaS platform that automates construction procurement for general contractors and real estate developers. The platform`s AI agents send requests to 6,100+ verified suppliers, collect quotes across formats, and compile them into a unified comparison table for C-level…",
+   "source": "CV.lv",
+   "posted": "2026-12-07",
+   "expires": "2027-01-07",
+   "remote_type": "FULLY_REMOTE",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "ai"
+   ],
+   "tags": [
+    "remote",
+    "by_desc"
+   ]
+  },
+  {
+   "id": "cv-1688879",
+   "title": "Jaunākais klientu apkalpošanas speciālists",
+   "url": "https://www.cv.lv/lv/vacancy/1688879",
+   "company": "INDEXO Banka AS",
+   "location": "Rīga",
+   "description": "",
+   "source": "CV.lv",
+   "posted": "2026-12-07",
+   "expires": "2026-12-21",
+   "remote_type": "ON_SITE",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "support"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cv-1688816",
+   "title": "Talent Acquisition Partner",
+   "url": "https://www.cv.lv/lv/vacancy/1688816",
+   "company": "If P&C Insurance AS Latvijas filiāle",
+   "location": "Rīga",
+   "description": "About the role Whatever your professional title is - with us in If you will contribute to something bigger. Together, we are providers of possibilities. Giving people the confidence to be curious, explore new worlds, start new businesses, and live their lives. We are looking for a dedicated Talent…",
+   "source": "CV.lv",
+   "posted": "2026-12-07",
+   "expires": "2027-01-04",
+   "remote_type": "HYBRID",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "hr"
+   ],
+   "tags": [
+    "hybrid"
+   ]
+  },
+  {
+   "id": "cv-1688875",
+   "title": "Grāmatveža asistents/e",
+   "url": "https://www.cv.lv/lv/vacancy/1688875",
+   "company": "Leinonen SIA",
+   "location": "Rīga",
+   "description": "",
+   "source": "CV.lv",
+   "posted": "2026-12-07",
+   "expires": "2027-01-07",
+   "remote_type": "HYBRID",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "admin"
+   ],
+   "tags": [
+    "hybrid"
+   ]
+  },
+  {
+   "id": "cv-1688856",
+   "title": "Iekšējās komunikācijas spciālists Sabiedrisko attiecību daļā",
+   "url": "https://www.cv.lv/lv/vacancy/1688856",
+   "company": "Paula Stradiņa Klīniskā universitātes slimnīca",
+   "location": "Rīga",
+   "description": "Izvēlies karjeru, kam ir nozīme! Paula Stradiņa klīniskā universitātes slimnīca apvieno vairāk kā 3500 profesionāļus, kuri kopīgiem spēkiem veido veselīgāku un stiprāku sabiedrību. Mēs piedāvājam ne tikai stabilu darbu un izaugsmes iespējas, bet arī iespēju būt daļai no komandas, kur rūpes par…",
+   "source": "CV.lv",
+   "posted": "2026-12-07",
+   "expires": "2027-01-07",
+   "remote_type": "ON_SITE",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "marketing"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cv-1687746",
+   "title": "Mārketinga speciālists",
+   "url": "https://www.cv.lv/lv/vacancy/1687746",
+   "company": "MFD Veselības grupa",
+   "location": "Rīga",
+   "description": "",
+   "source": "CV.lv",
+   "posted": "2026-12-07",
+   "expires": "2027-01-07",
+   "remote_type": "ON_SITE",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "marketing"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cvm-1664421",
+   "title": "Tirdzniecības mārketinga speciālists/-e",
+   "url": "https://www.cvmarket.lv/tirdzniecibas-marketinga-specialists-e-riga-froneri-latvia-sia-1664421",
+   "company": "Froneri Latvia, SIA",
+   "location": "Rīga",
+   "description": "",
+   "source": "CVMarket.lv",
+   "posted": "2026-12-07",
+   "expires": "",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "marketing"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cvm-1664410",
+   "title": "Personāla speciālists/-e",
+   "url": "https://www.cvmarket.lv/personala-specialists-e-riga-dardedze-holografija-sia-1664410",
+   "company": "Dardedze Hologrāfija, SIA",
+   "location": "Rīga",
+   "description": "",
+   "source": "CVMarket.lv",
+   "posted": "2026-12-07",
+   "expires": "",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "hr"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cvm-1664302",
+   "title": "Iepirkumu daļas asistents/-e",
+   "url": "https://www.cvmarket.lv/iepirkumu-dalas-asistents-e-riga-osama-distributors-akf-1664302",
+   "company": "OSAMA DISTRIBUTORS, AKF",
+   "location": "Rīga",
+   "description": "",
+   "source": "CVMarket.lv",
+   "posted": "2026-12-07",
+   "expires": "",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-57891281",
+   "title": "Meklējam administratoru mūsu komandai. Ja Tev patīk kārtība, Tu viegli atrodi kopīgu v",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/bkkmln.html",
+   "company": "SIA Ziedu baze riga",
+   "location": "Rīga, centrs",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-07",
+   "profession": "Administrators",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-58363609",
+   "title": "Jauns, ekskluzīvs lounge klubs Rīgas centrā ar premium cabaret konceptu meklē hostess /",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/bgdxlm.html",
+   "company": "Sia Hvoya",
+   "location": "Rīga, centrs",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-07",
+   "profession": "Administrators",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-58185423",
+   "title": "Piedāvājam papildu darbu palīgam/asistentam. Zemāk ir pilns pienākumu saraksts, kuro",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/assistant/bbmpbp.html",
+   "company": "SIA Next Baltic",
+   "location": "Rīga, Iļģuciems",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-07",
+   "profession": "Asistents",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-58345977",
+   "title": "Aicinām komandai pievienoties: Uzkopšanas darbu vadītāja asistents/-e Darba pienākumi",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/assistant/knbgm.html",
+   "company": "SIA Marivo",
+   "location": "Rīga, Pļavnieki",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-07",
+   "profession": "Asistents",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-57671195",
+   "title": "Aicinām pievienoties komandai Lietvedi/asistenti Darba vieta no janvāra vidus Jugla, ap",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/clerk/ccpixp.html",
+   "company": "Kokvedēji SIA",
+   "location": "Rīga, Jugla",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-07",
+   "profession": "Lietvedis",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-58363459",
+   "title": "Pasākumu koordinatore / Bērnu ballīšu telpas saimniece (Rīga) Mūsdienīga un mājīga bē",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/mxklx.html",
+   "company": "SIA Spēlējot",
+   "location": "Rīga, centrs",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-06",
+   "profession": "Administrators",
+   "first_seen": "2026-12-07",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
   {
    "id": "ss-58360061",
    "title": "Suši bāram vajadzīgs administrators. Galvēnie pienākumi: -pasūtījumu pieņemšana -k",
@@ -101,22 +371,6 @@
    "first_seen": "2026-12-05",
    "groups": [
     "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1664313",
-   "title": "Personāla speciālists/-e",
-   "url": "https://www.cvmarket.lv/personala-specialists-e-riga-dardedze-holografija-sia-1664313",
-   "company": "Dardedze Hologrāfija, SIA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-12-05",
-   "expires": "",
-   "first_seen": "2026-12-05",
-   "groups": [
-    "hr"
    ],
    "tags": []
   },
@@ -251,26 +505,6 @@
    "first_seen": "2026-12-05",
    "groups": [
     "support"
-   ],
-   "tags": [
-    "hybrid",
-    "no_city"
-   ]
-  },
-  {
-   "id": "cv-1688549",
-   "title": "Aktīvās pārdošanas projektu administrators/-e",
-   "url": "https://www.cv.lv/lv/vacancy/1688549",
-   "company": "Citadele Grupa",
-   "location": "",
-   "description": "Veselības apdrošināšana, profesionālās izaugsmes un attīstības iespējas, kā arī 4 papildu apmaksātas brīvdienas gadā.",
-   "source": "CV.lv",
-   "posted": "2026-12-04",
-   "expires": "2026-12-14",
-   "remote_type": "HYBRID",
-   "first_seen": "2026-12-05",
-   "groups": [
-    "admin"
    ],
    "tags": [
     "hybrid",
@@ -1019,22 +1253,6 @@
    "tags": []
   },
   {
-   "id": "ss-57917580",
-   "title": "Meklējam administratoru mūsu komandai. Ja Tev patīk kārtība, Tu viegli atrodi kopīgu v",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/bhmfdk.html",
-   "company": "SIA Ziedu baze riga",
-   "location": "Rīga, centrs",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-12-03",
-   "profession": "Administrators",
-   "first_seen": "2026-12-04",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
    "id": "ss-58352769",
    "title": "Infinity Padel Meklē Administratori Tev patīk darbs ar cilvēkiem, aktīva ikdiena, ska",
    "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/cccjp.html",
@@ -1060,38 +1278,6 @@
    "source": "ss.lv",
    "posted": "2026-12-03",
    "profession": "Administrators",
-   "first_seen": "2026-12-04",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-58258826",
-   "title": "Meklējam papildspēkus – Operacionālā vadītāja asistentu/-i. Meklējam atbildīgu, ener",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/assistant/nxcfm.html",
-   "company": "Festimo Grupa",
-   "location": "Rīga, centrs",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-12-03",
-   "profession": "Asistents",
-   "first_seen": "2026-12-04",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-56202552",
-   "title": "Uzņēmums, kas nodarbojas ar tabakas izstrādājumu un aksesuāru vairumtirdzniecību, aicina",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/assistant/ldnff.html",
-   "company": "Rasta 1 SIA",
-   "location": "Rīga, Šķirotava",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-12-03",
-   "profession": "Asistents",
    "first_seen": "2026-12-04",
    "groups": [
     "admin"
@@ -1156,7 +1342,7 @@
    "location": "Rīga",
    "description": "",
    "source": "CVMarket.lv",
-   "posted": "2026-12-03",
+   "posted": "2026-12-02",
    "expires": "",
    "first_seen": "2026-12-03",
    "groups": [
@@ -2262,25 +2448,6 @@
    "tags": []
   },
   {
-   "id": "cv-1686679",
-   "title": "E-komercijas vadītājs/-a Baltijas valstīs",
-   "url": "https://www.cv.lv/lv/vacancy/1686679",
-   "company": "IKEA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CV.lv",
-   "posted": "2026-11-30",
-   "expires": "2026-12-06",
-   "remote_type": "HYBRID",
-   "first_seen": "2026-12-01",
-   "groups": [
-    "web"
-   ],
-   "tags": [
-    "hybrid"
-   ]
-  },
-  {
    "id": "cv-1686673",
    "title": "HR Specialist",
    "url": "https://www.cv.lv/lv/vacancy/1686673",
@@ -2361,22 +2528,6 @@
    "first_seen": "2026-12-01",
    "groups": [
     "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-58343763",
-   "title": "Pievienojies mūsu komandai kā klientu apkalpošanas speciālists Promo Cash & Carry veikal",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/expert/bedkck.html",
-   "company": "Sanitex, SIA",
-   "location": "Rīga, Jugla",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-11-30",
-   "profession": "Speciālists",
-   "first_seen": "2026-12-01",
-   "groups": [
-    "support"
    ],
    "tags": []
   },
@@ -2474,22 +2625,6 @@
    "source": "CVMarket.lv",
    "posted": "2026-11-30",
    "expires": "",
-   "first_seen": "2026-11-30",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-58341566",
-   "title": "Ilunch ir mūsdienīgs restorāns Rīgā, kas piedāvā svaigi pagatavotas, kvalitatīvas un gar",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/binxd.html",
-   "company": "Innovative Restaurant H...",
-   "location": "Rīga, Teika",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-11-30",
-   "profession": "Administrators",
    "first_seen": "2026-11-30",
    "groups": [
     "admin"
@@ -3225,7 +3360,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-11-25",
-   "expires": "",
+   "expires": "2026-12-12",
    "first_seen": "2026-11-26",
    "groups": [
     "marketing"
@@ -4287,38 +4422,6 @@
    "tags": []
   },
   {
-   "id": "ss-58319796",
-   "title": "Akciju sabiedrība \"Gaso\" (Gāzes apgādes sistēmas operators) aicina darbā Tehniķi darbam",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/clerk/bhiigf.html",
-   "company": "As gaso",
-   "location": "Rīga, centrs",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-11-23",
-   "profession": "Lietvedis",
-   "first_seen": "2026-11-24",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-58318546",
-   "title": "Ассистент руководителя проектов по продажам SIA Bf-Esse приглашает в свою команду асс",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/manager/ghjic.html",
-   "company": "Sia bf-esse",
-   "location": "Rīga, Jugla",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-11-23",
-   "profession": "Menedžeris",
-   "first_seen": "2026-11-24",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
    "id": "cvm-1663290",
    "title": "PERSONĀLA SPECIĀLISTS Personāla vadības daļā",
    "url": "https://www.cvmarket.lv/personala-specialists-personala-vadibas-dala-riga-paula-stradina-kliniska-universitates-slimnica-sia-1663290",
@@ -4722,25 +4825,6 @@
    ]
   },
   {
-   "id": "cv-1683559",
-   "title": "Digital Resilience Specialist",
-   "url": "https://www.cv.lv/lv/vacancy/1683559",
-   "company": "If P&C Insurance AS Latvijas filiāle",
-   "location": "Rīga",
-   "description": "About the role Would you be interested in driving improvements and turning resilience requirements into practical actions? We are looking for a Digital Resilience Specialist who can help strengthen digital resilience across If by coordinating improvement initiatives, facilitating collaboration…",
-   "source": "CV.lv",
-   "posted": "2026-11-20",
-   "expires": "2026-12-06",
-   "remote_type": "HYBRID",
-   "first_seen": "2026-11-20",
-   "groups": [
-    "marketing"
-   ],
-   "tags": [
-    "hybrid"
-   ]
-  },
-  {
    "id": "cv-1683540",
    "title": "Vecākais lietvedis/-e",
    "url": "https://www.cv.lv/lv/vacancy/1683540",
@@ -4897,22 +4981,6 @@
    "first_seen": "2026-11-20",
    "groups": [
     "marketing"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-58310753",
-   "title": "Piedāvājam papildu darbu palīgam/asistentam. Zemāk ir pilns pienākumu saraksts, kuro",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/secretary/gekcx.html",
-   "company": "SIA Next Baltic",
-   "location": "Rīga, Iļģuciems",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-11-20",
-   "profession": "Sekretārs",
-   "first_seen": "2026-11-20",
-   "groups": [
-    "admin"
    ],
    "tags": []
   },
@@ -5874,25 +5942,6 @@
    ]
   },
   {
-   "id": "cv-1677353",
-   "title": "Senior Talent Acquisition Specialist",
-   "url": "https://www.cv.lv/lv/vacancy/1677353",
-   "company": "Arvato Systems Latvia SIA",
-   "location": "Rīga",
-   "description": "Are you passionate about attracting top talent and creating a great employee experience? Join Arvato Systems Latvia as a Senior Talent Acquisition Specialist. You will play a key role in recruiting IT professionals, shaping our talent acquisition strategy and using data to improve recruitment. You…",
-   "source": "CV.lv",
-   "posted": "2026-11-17",
-   "expires": "2026-12-17",
-   "remote_type": "HYBRID",
-   "first_seen": "2026-11-19",
-   "groups": [
-    "hr"
-   ],
-   "tags": [
-    "hybrid"
-   ]
-  },
-  {
    "id": "cv-1679326",
    "title": "Mākslīgā intelekta projektu vadītājs/-a",
    "url": "https://www.cv.lv/lv/vacancy/1679326",
@@ -6572,41 +6621,6 @@
    "tags": []
   },
   {
-   "id": "cv-1678306",
-   "title": "IT infrastruktūras un Microsoft 365 administrators/-e",
-   "url": "https://www.cv.lv/lv/vacancy/1678306",
-   "company": "Kvadrum SIA",
-   "location": "Rīga",
-   "description": "KVADRUM SIA Būvniecības uzņēmums (www.kvadrum.lv), kas specializējies daudzveidīgu būvniecības pakalpojumu nozarē (ēku būvniecība un rekonstrukcija), aicina savā profesionālajā komandā: IT infrastruktūras un Microsoft 365 administratoru Par amatu Meklējam IT sistēmu administratoru, kurš uzņemsies…",
-   "source": "CV.lv",
-   "posted": "2026-11-13",
-   "expires": "2026-12-06",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-19",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1677529",
-   "title": "Mārketinga un satura speciālists/-e (ar AI rīku pieredzi)",
-   "url": "https://www.cv.lv/lv/vacancy/1677529",
-   "company": "Crego Group",
-   "location": "Rīga",
-   "description": "Mēs turpinām attīstīt XCredit zīmolu Latvijā, tāpēc meklējam kolēģi, kurš dzīvo digitālajā vidē, seko līdzi aktuālajām tendencēm un spēj idejas ātri pārvērst reālās mārketinga aktivitātēs. Tu cieši sadarbosies ar produktu mārketinga, CRM, pārdošanas un citām grupas komandām. Grupas līmenī saņemsi…",
-   "source": "CV.lv",
-   "posted": "2026-11-13",
-   "expires": "2026-12-06",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-19",
-   "groups": [
-    "ai",
-    "marketing"
-   ],
-   "tags": []
-  },
-  {
    "id": "cv-1681331",
    "title": "Vadības asistents (-e)",
    "url": "https://www.cv.lv/lv/vacancy/1681331",
@@ -6658,23 +6672,6 @@
    "tags": [
     "hybrid"
    ]
-  },
-  {
-   "id": "cv-1678243",
-   "title": "Korporatīvo klientu apkalpošanas nodaļas pārdevējs/-a Ulmaņa gatvē",
-   "url": "https://www.cv.lv/lv/vacancy/1678243",
-   "company": "DEPO",
-   "location": "Rīga",
-   "description": "",
-   "source": "CV.lv",
-   "posted": "2026-11-13",
-   "expires": "2026-12-06",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-19",
-   "groups": [
-    "support"
-   ],
-   "tags": []
   },
   {
    "id": "cv-1681275",
@@ -6861,7 +6858,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-11-12",
-   "expires": "",
+   "expires": "2026-12-12",
    "first_seen": "2026-11-19",
    "groups": [
     "marketing"
@@ -6913,7 +6910,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-11-12",
-   "expires": "",
+   "expires": "2026-12-12",
    "first_seen": "2026-11-19",
    "groups": [
     "support"
@@ -6929,7 +6926,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-11-12",
-   "expires": "",
+   "expires": "2026-12-12",
    "first_seen": "2026-11-19",
    "groups": [
     "admin"
@@ -7135,7 +7132,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-11-11",
-   "expires": "",
+   "expires": "2026-12-12",
    "first_seen": "2026-11-19",
    "groups": [
     "support"
@@ -7221,7 +7218,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-11-10",
-   "expires": "",
+   "expires": "2026-12-12",
    "first_seen": "2026-11-19",
    "groups": [
     "admin"
@@ -7378,23 +7375,6 @@
    ]
   },
   {
-   "id": "cv-1679454",
-   "title": "Zīmola vadītājs/-a",
-   "url": "https://www.cv.lv/lv/vacancy/1679454",
-   "company": "Green Distribution SIA",
-   "location": "Rīga",
-   "description": "Augstāko izglītību mārketingā, uzņēmējdarbībā vai līdzīgā jomā; Pieredzi zīmola vai produktu vadībā FMCG segmentā, vēlama pieredze dzērienu kategorijā; Praktisku pieredzi zīmolu attīstībā starptautiskajos un eksporta tirgos; Pieredzi sadarbībā ar ārvalstu izplatītājiem, biznesa partneriem un…",
-   "source": "CV.lv",
-   "posted": "2026-11-10",
-   "expires": "2026-12-10",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-19",
-   "groups": [
-    "marketing"
-   ],
-   "tags": []
-  },
-  {
    "id": "cv-1679451",
    "title": "Sabiedrisko attiecību speciālists/-e",
    "url": "https://www.cv.lv/lv/vacancy/1679451",
@@ -7498,22 +7478,6 @@
    "first_seen": "2026-11-19",
    "groups": [
     "support"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-58270446",
-   "title": "Pārdošanas un klientu piesaistes speciālists/-e Management Technology aicina komandā ak",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/clerk/jifpj.html",
-   "company": "Management Technology",
-   "location": "Rīga, centrs",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-11-09",
-   "profession": "Lietvedis",
-   "first_seen": "2026-11-19",
-   "groups": [
-    "admin"
    ],
    "tags": []
   },
@@ -7758,109 +7722,6 @@
    "tags": [
     "hybrid"
    ]
-  },
-  {
-   "id": "cvm-1661981",
-   "title": "Personāla lietvedis/-e",
-   "url": "https://www.cvmarket.lv/personala-lietvedis-e-riga-depo-diy-sia-1661981",
-   "company": "DEPO DIY, SIA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-06",
-   "expires": "",
-   "first_seen": "2026-11-07",
-   "groups": [
-    "hr",
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1661947",
-   "title": "Logu mērītājs/-a – Montāžas procesu vadītājs/-a",
-   "url": "https://www.cvmarket.lv/logu-meritajs-a-montazas-procesu-vaditajs-a-riga-glasteks-sia-1661947",
-   "company": "GLASTEKS, SIA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-06",
-   "expires": "",
-   "first_seen": "2026-11-07",
-   "groups": [
-    "ai"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1678341",
-   "title": "B2B pārdošanas vadītājs/-a ar vācu valodas zināšanām",
-   "url": "https://www.cv.lv/lv/vacancy/1678341",
-   "company": "SIA \"Cef Recruitment & Solutions\"",
-   "location": "Rīga",
-   "description": "SIA Cef Recruitment & Solutions ir starptautisks personāla atlases un nodrošināšanas uzņēmums. Meklējam pieredzējušu pārdošanas speciālistu darbam ar uzņēmumiem Vācijā. Mēs atrodam klientus – Jūs noslēdzat līgumus! Mūsu AI tehnoloģijās balstītā sistēma nodrošina potenciālo klientu meklēšanu un…",
-   "source": "CV.lv",
-   "posted": "2026-11-06",
-   "expires": "2026-12-06",
-   "remote_type": "HYBRID",
-   "first_seen": "2026-11-06",
-   "groups": [
-    "ai"
-   ],
-   "tags": [
-    "hybrid",
-    "by_desc"
-   ]
-  },
-  {
-   "id": "cv-1678172",
-   "title": "Informācijas un komunikācijas tehnoloģiju pārvaldes vadītāja vietnieks/-ce",
-   "url": "https://www.cv.lv/lv/vacancy/1678172",
-   "company": "Rietumu Banka AS",
-   "location": "Rīga",
-   "description": "augstākā izglītība informācijas tehnoloģiju, datorzinātņu, uzņēmumu vadības vai saistītā jomā pieredze IT pārvaldības, IT stratēģijas un tehnoloģiju attīstības jautājumos izpratne par IT pārvaldības modeļiem, to izveidi, pilnveidošanu un ieviešanu zināšanas par IT arhitektūras principiem, tās…",
-   "source": "CV.lv",
-   "posted": "2026-11-06",
-   "expires": "2026-12-06",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-06",
-   "groups": [
-    "marketing"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1677962",
-   "title": "Mārketinga speciālists",
-   "url": "https://www.cv.lv/lv/vacancy/1677962",
-   "company": "MFD Veselības grupa",
-   "location": "Rīga",
-   "description": "",
-   "source": "CV.lv",
-   "posted": "2026-11-06",
-   "expires": "2026-12-06",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-06",
-   "groups": [
-    "marketing"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-58262965",
-   "title": "Aicinām komandā sociālo tīklu un mārketinga speciālistu/-i. Meklējam radošu un inici",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/advertising-manager/chlxo.html",
-   "company": "Gv solutions",
-   "location": "Rīga, centrs",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-11-06",
-   "profession": "Reklāmas menedžeris",
-   "first_seen": "2026-11-06",
-   "groups": [
-    "marketing"
-   ],
-   "tags": []
   }
  ]
 }
