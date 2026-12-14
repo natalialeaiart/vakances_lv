@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14 11:08",
+ "updated": "2026-12-14 11:27",
  "today": "2026-12-14",
  "archive_days": 30,
  "source_counts": {
-  "cv.lv": 1624,
+  "cv.lv": 1623,
   "cvmarket.lv": 2093,
-  "ss.lv": 212,
+  "ss.lv": 211,
   "megadarbs.lv": 1068,
   "prakse.lv": 117,
   "nva.gov.lv": 1060
@@ -3057,24 +3057,6 @@
    "tags": [
     "full_remote"
    ]
-  },
-  {
-   "id": "mega-12609",
-   "title": "Informācijas tehnoloģiju administrators",
-   "url": "https://megadarbs.lv/vakances/12609-informacijas-tehnologiju-administrators-4",
-   "company": "Nodokļu un muitas policija",
-   "location": "Rīga",
-   "description": "",
-   "source": "Megadarbs.lv",
-   "posted": "2026-12-08",
-   "remote_type": "ON_SITE",
-   "match_key": "informācijas tehnoloģiju administrators|rīga",
-   "expires": "2026-12-17",
-   "first_seen": "2026-12-08",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
   },
   {
    "id": "cv-1689136",
