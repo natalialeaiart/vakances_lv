@@ -1,7 +1,7 @@
 {
   "_help": "Слова до 4 букв (AI, HR, SMM, web) ищутся только как отдельное слово. Длинные — как начало/часть слова: 'personāl' поймает 'personāla', 'personālvadība'. Регистр не важен.",
 
-  "sources": { "cv.lv": true, "cvmarket.lv": true, "ss.lv": true },
+  "sources": { "cv.lv": true, "cvmarket.lv": true, "ss.lv": true, "megadarbs.lv": true, "prakse.lv": true, "nva.gov.lv": true },
   "archive_days": 30,
 
   "_ss_help": "Разделы ss.lv «Vakances»: адрес раздела → название профессии (по нему вакансия попадает в группу). Полный список разделов: https://www.ss.lv/lv/work/are-required/",
@@ -23,9 +23,9 @@
     {
       "id": "ai",
       "name": "AI и контент",
-      "search": ["mākslīgais intelekts", "mākslīgā intelekta", "AI", "content creator", "satura veidotājs", "UGC", "video", "prompt", "copywriter", "tekstu autors"],
-      "title": ["mākslīg", "intelekt", "ai", "ии", "нейросет", "prompt", "промпт", "generative", "ģeneratīv", "content creator", "satura veidotāj", "satura radītāj", "контент", "ugc", "video", "видео", "montāž", "монтаж", "copywrit", "копирайт", "tekstu autor", "chatgpt"],
-      "description": ["mākslīg", "ai", "ии", "нейросет", "prompt", "generative", "chatgpt", "ugc", "content creator", "satura veidotāj"]
+      "search": ["mākslīgais intelekts", "mākslīgā intelekta", "AI", "content creator", "AI creator", "creator", "satura veidotājs", "satura radītājs", "UGC", "video", "prompt", "copywriter", "tekstu autors"],
+      "title": ["mākslīg", "intelekt", "ai", "ии", "нейросет", "prompt", "промпт", "generative", "ģeneratīv", "content creator", "creator", "креатор", "satura veidotāj", "satura radītāj", "satura autor", "контент", "ugc", "video", "видео", "montāž", "монтаж", "copywrit", "копирайт", "tekstu autor", "chatgpt"],
+      "description": ["mākslīg", "ai", "ии", "нейросет", "prompt", "generative", "chatgpt", "ugc", "content creator", "ai creator", "satura veidotāj"]
     },
     {
       "id": "marketing",

@@ -22,6 +22,14 @@
   header h1{font:400 44px/1.05 var(--serif);letter-spacing:-.01em;margin:0 0 10px}
   header p{margin:0;color:var(--muted);font-size:13px;letter-spacing:.02em}
   .controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:18px 0 14px;margin:26px 0 8px;border-bottom:1px solid var(--line)}
+  .tabs{display:flex;flex-wrap:wrap;gap:6px 26px;margin-bottom:14px}
+  .tab{font:400 19px/1.2 var(--serif);background:none;border:0;border-bottom:2px solid transparent;
+       color:var(--muted);padding:0 0 5px;cursor:pointer}
+  .tab:hover{color:var(--ink)}
+  .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+  .tab .n{font:400 12px var(--sans);opacity:.7;margin-left:5px}
+  .hint{font-size:13px;color:var(--muted);margin:0}
+  [hidden]{display:none!important}
   .chips{display:flex;flex-wrap:wrap;gap:7px}
   .chip{font:500 13px var(--sans);border:1px solid var(--line);background:transparent;color:var(--muted);
         padding:6px 12px;border-radius:999px;cursor:pointer;transition:.15s}
@@ -61,9 +69,14 @@
   </header>
 
   <div class="controls">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-tab="groups">Мои группы<span class="n" id="nGroups"></span></button>
+      <button class="tab" role="tab" data-tab="remote">Полностью удалённо<span class="n" id="nRemote"></span></button>
+    </div>
     <div class="chips" id="chips"></div>
+    <p class="hint" id="remoteHint" hidden>Все профессии, где сам сайт или название вакансии говорит «полностью удалённо». Гибрид сюда не попадает.</p>
     <div class="row2">
-      <label><input type="checkbox" id="onlyRemote"> только удалённо</label>
+      <label id="onlyRemoteBox"><input type="checkbox" id="onlyRemote"> только удалённо</label>
       <label><input type="checkbox" id="showSeen"> показать скрытые</label>
     </div>
   </div>
@@ -74,7 +87,7 @@
   <h2>Архив · <span id="days">30</span> дней <b id="nOld"></b></h2>
   <div id="archive"></div>
 
-  <footer>Источники: cv.lv · cvmarket.lv · ss.lv · обновляется раз в день · <a href="https://github.com/natalialeaiart/vakances_lv/actions/workflows/daily.yml" target="_blank" rel="noopener">запустить вручную</a></footer>
+  <footer>Источники: cv.lv · cvmarket.lv · ss.lv · megadarbs.lv · prakse.lv · NVA · обновляется раз в день · <a href="https://github.com/natalialeaiart/vakances_lv/actions/workflows/daily.yml" target="_blank" rel="noopener">запустить вручную</a></footer>
 </div>
 
 <script>
@@ -82,7 +95,8 @@ const store = {
   get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
-const TAGS = { remote:"удалённо", hybrid:"гибрид", no_city:"город не указан", by_desc:"по описанию" };
+const TAGS = { remote:"удалённо", full_remote:"полностью удалённо", hybrid:"гибрид", no_city:"город не указан", by_desc:"по описанию" };
+const isRemote = j => j.tags.includes("remote") || j.tags.includes("full_remote");
 const fmtDate = iso => new Date(iso + "T12:00:00").toLocaleDateString("ru-RU", {day:"numeric", month:"long", weekday:"short"});
 const ago = (iso, today) => {
   const d = Math.round((new Date(today) - new Date(iso)) / 864e5);
@@ -91,11 +105,21 @@ const ago = (iso, today) => {
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 let DATA, off = new Set(store.get("groupsOff", [])), seen = new Set(store.get("seen", []));
+let tab = store.get("tab", "groups");
 
 function render(){
   const onlyRemote = document.getElementById("onlyRemote").checked;
   const showSeen = document.getElementById("showSeen").checked;
   const names = Object.fromEntries(DATA.groups.map(g => [g.id, g.name]));
+  const inRemoteTab = tab === "remote";
+
+  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
+  document.getElementById("chips").hidden = inRemoteTab;
+  document.getElementById("onlyRemoteBox").hidden = inRemoteTab;
+  document.getElementById("remoteHint").hidden = !inRemoteTab;
+  const unseen = j => !seen.has(j.id);
+  document.getElementById("nGroups").textContent = DATA.jobs.filter(j => unseen(j) && j.groups.some(g => !off.has(g))).length;
+  document.getElementById("nRemote").textContent = DATA.jobs.filter(j => unseen(j) && j.tags.includes("full_remote")).length;
 
   // счётчики по группам (без учёта скрытых)
   const counts = {};
@@ -105,8 +129,9 @@ function render(){
   ).join("");
 
   const visible = DATA.jobs.filter(j =>
-    j.groups.some(g => !off.has(g)) &&
-    (!onlyRemote || j.tags.includes("remote")) &&
+    (inRemoteTab
+      ? j.tags.includes("full_remote")
+      : j.groups.some(g => !off.has(g)) && (!onlyRemote || isRemote(j))) &&
     (showSeen || !seen.has(j.id))
   );
 
@@ -117,7 +142,7 @@ function render(){
       ${j.description ? `<div class="desc">${esc(j.description)}</div>` : ""}
       <div class="tags">
         ${j.groups.map(g => `<span class="tag">${esc(names[g] || g)}</span>`).join("")}
-        ${j.tags.map(t => `<span class="tag ${t === "remote" || t === "hybrid" ? "" : "warn"}">${TAGS[t] || t}</span>`).join("")}
+        ${j.tags.map(t => `<span class="tag ${["remote", "full_remote", "hybrid"].includes(t) ? "" : "warn"}">${TAGS[t] || t}</span>`).join("")}
       </div>
       <button class="hide" data-id="${esc(j.id)}">${seen.has(j.id) ? "вернуть" : "скрыть"}</button>
     </article>`;
@@ -134,6 +159,8 @@ function render(){
 }
 
 document.addEventListener("click", e => {
+  const tb = e.target.closest(".tab");
+  if (tb){ tab = tb.dataset.tab; store.set("tab", tab); render(); }
   const chip = e.target.closest(".chip");
   if (chip){ const g = chip.dataset.g; off.has(g) ? off.delete(g) : off.add(g); store.set("groupsOff", [...off]); render(); }
   const hb = e.target.closest(".hide");

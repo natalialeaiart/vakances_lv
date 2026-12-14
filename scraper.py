@@ -1,8 +1,10 @@
 """
-Бот вакансий: cv.lv, cvmarket.lv, ss.lv
+Бот вакансий: cv.lv, cvmarket.lv, ss.lv, megadarbs.lv, prakse.lv, NVA (data.gov.lv)
 Раз в день собирает вакансии, фильтрует по config.json и сохраняет в data/jobs.json.
 Страница index.html читает этот файл и показывает ленту.
 """
+import csv
+import io
 import json
 import re
 import sys
@@ -67,7 +69,8 @@ UNKNOWN_LOC = {w.lower() for w in CONFIG["unknown_location_words"]}
 
 
 def classify(job):
-    """Возвращает (группы, совпало_по_описанию) или None, если вакансия не подходит."""
+    """Возвращает (группы, совпало_по_описанию); группы могут быть пустыми.
+    None — профессия из списка исключений."""
     # у ss.lv название — начало текста объявления, поэтому добавляем профессию из раздела
     title = f'{job["title"]} {job.get("profession", "")}'
     desc = job["description"]
@@ -82,7 +85,21 @@ def classify(job):
             if g["desc"] and g["desc"].search(desc):
                 groups.append(g["id"])
         by_desc = bool(groups)
-    return (groups, by_desc) if groups else None
+    return groups, by_desc
+
+
+def full_remote(job):
+    """«Точно полностью удалённо»: так сказано в поле самого сайта, в названии или в месте работы.
+    Описание не считаем; у ss.lv название — это текст объявления, поэтому ss.lv сюда не берём."""
+    rt = job.get("remote_type")
+    if rt:
+        return rt == "FULLY_REMOTE"
+    if job.get("source") == "ss.lv":
+        return False
+    text = f'{job["title"]} {job["location"]}'
+    if HYBRID and HYBRID.search(text):
+        return False
+    return bool(REMOTE and REMOTE.search(text))
 
 
 def location_tags(job):
@@ -126,8 +143,8 @@ def make_session():
     return s
 
 
-def get(session, url, **kw):
-    r = session.get(url, headers=HEADERS, timeout=(10, 30), **kw)
+def get(session, url, headers=None, **kw):
+    r = session.get(url, headers=headers or HEADERS, timeout=(10, 30), **kw)
     r.raise_for_status()
     time.sleep(PAUSE)
     return r
@@ -343,6 +360,149 @@ def collect_ss(session, today):
     return jobs, removable
 
 
+# ---------- megadarbs.lv (вся лента по 20 на странице) ----------
+
+def match_key(title, location):
+    """Megadarbs повторяет вакансии NVA: одинаковое название и город → одна вакансия."""
+    return f"{title.lower()}|{location.lower()}"
+
+
+def collect_megadarbs(session, today):
+    base = "https://megadarbs.lv"
+    jobs, ids, complete = [], set(), False
+    for page in range(1, CONFIG.get("megadarbs_max_pages", 100) + 1):
+        r = get(session, f"{base}/vakances", params={"page": page} if page > 1 else None)
+        soup = BeautifulSoup(r.content, "html.parser")
+        arts = soup.select("main article")
+        for art in arts:
+            a = art.select_one('h2 a[href^="/vakances/"]')
+            m = re.match(r"/vakances/(\d+)", a["href"]) if a else None
+            if not m or m.group(1) in ids:
+                continue
+            ids.add(m.group(1))
+            title = clean(a.get_text(" "))
+            # строка под названием: «Компания · Город · klātienē» или «Privātpersona · Attālināti»
+            meta = next((p for p in art.select("p") if "€" not in p.get_text()), None)
+            parts = [clean(s) for s in meta.stripped_strings] if meta else []
+            parts = [p for p in parts if p and p != "·"]
+            company = parts[0] if parts else ""
+            where = parts[-1] if len(parts) > 1 else ""
+            city, _, mode = where.partition("·")
+            city, mode = clean(city), clean(mode).lower()
+            remote_type = ""
+            if city.lower().startswith("attālināt"):
+                remote_type, city = "FULLY_REMOTE", ""
+            elif "hibrīd" in mode:
+                remote_type = "HYBRID"
+            elif "klātien" in mode:
+                remote_type = "ON_SITE"
+            when = art.find("span", title=re.compile(r"^\d{2}\.\d{2}\.\d{4}$"))
+            posted = datetime.strptime(when["title"], "%d.%m.%Y").date() if when else today
+            jobs.append({
+                "id": f"mega-{m.group(1)}",
+                "title": title,
+                "url": base + a["href"],
+                "company": company,
+                "location": city,
+                "description": "",
+                "source": "Megadarbs.lv",
+                "posted": posted.isoformat(),
+                "remote_type": remote_type,
+                "match_key": match_key(title, city),
+            })
+        print(f"  megadarbs стр. {page}: {len(arts)}")
+        if len(arts) < 20:
+            complete = page > 1 or bool(arts)
+            break
+    return jobs, (lambda j: complete)
+
+
+# ---------- prakse.lv (практики и работа для начинающих) ----------
+
+def collect_prakse(session, today):
+    base = "https://www.prakse.lv"
+    jobs, ids, total, page = [], set(), None, 1
+    while page and page <= 30:
+        d = get(session, f"{base}/vacancies/{page}/0/0/0/0",
+                headers={**HEADERS, "X-Requested-With": "XMLHttpRequest"}).json()
+        total = d.get("totalItemsCount", total)
+        soup = BeautifulSoup("".join(d.get("items") or []), "html.parser")
+        for item in soup.select("section.item"):
+            a = item.select_one("h2 a")
+            m = re.search(r"/vacancy/(\d+)", a["href"]) if a else None
+            if not m or m.group(1) in ids:
+                continue
+            ids.add(m.group(1))
+            comp = item.select_one("h5")
+            info = item.select_one("ul.item-middle-additional")
+            info = clean(info.get_text(" ")) if info else ""   # «Darbs • līdz 14.01.2027 • Rīga, Latvia»
+            bits = [clean(b) for b in info.split("•")]
+            till = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", info)
+            place = bits[-1] if len(bits) > 1 and not re.search(r"\d{2}\.\d{2}\.\d{4}", bits[-1]) else ""
+            place = re.sub(r",\s*(Latvia|Latvija)$", "", place, flags=re.I)
+            jobs.append({
+                "id": f"prakse-{m.group(1)}",
+                "title": clean(a.get_text(" ")),
+                "url": a["href"] if a["href"].startswith("http") else base + a["href"],
+                "company": clean(comp.get_text(" ")) if comp else "",
+                "location": place,
+                "description": bits[0] if bits else "",   # «Prakse» или «Darbs»
+                "source": "Prakse.lv",
+                "posted": today.isoformat(),  # в списке даты нет — считаем днём, когда бот её увидел
+                "expires": f"{till.group(3)}-{till.group(2)}-{till.group(1)}" if till else "",
+            })
+        nxt = re.search(r"/vacancies/(\d+)", d.get("nextPage") or "")
+        page = int(nxt.group(1)) if nxt else None
+        print(f"  prakse.lv: {len(jobs)}/{total}")
+    complete = bool(total) and len(jobs) >= total * 0.95
+    return jobs, (lambda j: complete)
+
+
+# ---------- NVA (официальные открытые данные, data.gov.lv, обновляются каждый день) ----------
+
+def nva_city(address):
+    """«Gaujas iela 33A, Ādaži, Ādažu nov.» → «Ādaži»; без города — «Ādažu nov.»."""
+    parts = [clean(p) for p in address.split(",") if clean(p)]
+    names = [p for p in parts if not re.search(r"\d", p)]
+    towns = [p for p in names if not re.search(r"\b(nov|pag)\.?$", p, re.I)]
+    return (towns or names or [""])[-1]
+
+
+def collect_nva(session, today):
+    pkg = get(session, "https://data.gov.lv/dati/api/3/action/package_show",
+              params={"id": CONFIG.get("nva_dataset", "cb6831cb-1d89-44a3-b889-b43c411df4fe")}).json()
+    res = next(r for r in pkg["result"]["resources"] if (r.get("format") or "").upper() == "CSV")
+    text = get(session, res["url"]).content.decode("utf-8-sig")
+    jobs = []
+    for row in csv.DictReader(io.StringIO(text)):
+        nr = clean(row.get("Vakances_Nr"))
+        raw = clean(row.get("Vakances_nosaukums"))
+        if not nr or not raw:
+            continue
+        title = raw[:1].upper() + raw[1:].lower() if raw.isupper() else raw
+        city = nva_city(row.get("Vieta") or "")
+        link = clean(row.get("Vakances_paplasinats_apraksts"))
+        lo, hi = clean(row.get("Alga_no")), clean(row.get("Alga_lidz"))
+        money = lambda x: f"{float(x):.0f}" if re.match(r"^\d+(\.\d+)?$", x) else x
+        salary = (f"{money(lo)}–{money(hi)} €" if lo and hi and lo != hi else f"{money(lo or hi)} €") if (lo or hi) else ""
+        jobs.append({
+            "id": f"nva-{nr}",
+            "title": title,
+            "url": link if link.startswith("http") else "https://cvvp.nva.gov.lv/#/pub/vakances",
+            "company": "",  # в открытых данных только регистрационный номер работодателя
+            "location": city,
+            "description": " · ".join(x for x in (clean(row.get("Vakances_kategorija")), salary,
+                                                  clean(row.get("Slodzes_tips"))) if x),
+            "source": "NVA.gov.lv",
+            "posted": clean(row.get("Aktualizacijas_datums"))[:10] or today.isoformat(),
+            "expires": clean(row.get("Pieteiksanas_termins"))[:10],
+            "match_key": match_key(title, city),
+        })
+    print(f"  NVA: {len(jobs)} (файл {(res.get('last_modified') or '')[:10]})")
+    complete = len(jobs) > 0
+    return jobs, (lambda j: complete)
+
+
 def all_queries():
     qs = []
     for g in CONFIG["groups"]:
@@ -357,7 +517,15 @@ def all_queries():
     return out
 
 
-SOURCES = {"cv.lv": collect_cvlv, "cvmarket.lv": collect_cvmarket, "ss.lv": collect_ss}
+# порядок важен: Megadarbs раньше NVA — из двух копий одной вакансии остаётся карточка Megadarbs
+# (там есть название компании), а срок подачи берётся из NVA
+SOURCES = {"cv.lv": collect_cvlv, "cvmarket.lv": collect_cvmarket, "ss.lv": collect_ss,
+           "megadarbs.lv": collect_megadarbs, "prakse.lv": collect_prakse, "nva.gov.lv": collect_nva}
+
+
+def dedupe_key(j):
+    """Одна вакансия на двух сайтах. Без компании (NVA) различаем по городу."""
+    return (j["title"].lower(), j["company"].lower() or "@" + j["location"].lower())
 
 
 # ---------- сбор ----------
@@ -367,6 +535,7 @@ def main():
     today = now.date()
     session = make_session()
     found, keys, failed = {}, set(), []
+    matched_by = {}  # match_key → id (Megadarbs ↔ NVA)
     seen = {}       # источник → все id, которые он вернул сегодня
     removable = {}  # источник → можно ли удалить пропавшую вакансию
     counts = {}     # источник → сколько объявлений вернул
@@ -398,11 +567,19 @@ def main():
         added = 0
         for j in jobs:
             # одна и та же вакансия может быть на двух сайтах
-            key = (j["title"].lower(), j["company"].lower())
+            key = dedupe_key(j)
+            mk = j.get("match_key")
+            if mk and mk in matched_by:
+                twin = found[matched_by[mk]]
+                if j.get("expires") and not twin.get("expires"):
+                    twin["expires"] = j["expires"]  # срок подачи из NVA для карточки Megadarbs
+                continue
             if j["id"] in found or key in keys:
                 continue
             found[j["id"]] = j
             keys.add(key)
+            if mk:
+                matched_by[mk] = j["id"]
             added += 1
         print(f"  {name}: {len(jobs)} объявлений, новых в выборке {added}")
 
@@ -441,21 +618,31 @@ def main():
         if j.get("expires") and j["expires"] < today.isoformat():
             continue  # срок вакансии вышел, даже если сайт её ещё показывает
         c = classify(j)
-        if not c:
-            continue
+        if c is None:
+            continue  # профессия из списка исключений
         loc = location_tags(j)
         if loc is None:
             continue
-        j["groups"], by_desc = c
+        groups, by_desc = c
+        fr = "hybrid" not in loc and full_remote(j)
+        if not groups and not fr:
+            continue  # вне групп берём только точно удалённые — для вкладки «Полностью удалённо»
+        j["groups"] = groups
+        if fr:
+            loc = ["full_remote" if t == "remote" else t for t in loc]
+            if "full_remote" not in loc:
+                loc.insert(0, "full_remote")
         j["tags"] = loc + (["by_desc"] if by_desc else [])
         jobs.append(j)
     jobs.sort(key=lambda j: (j["first_seen"], j["posted"]), reverse=True)
     # одна и та же вакансия с двух сайтов — оставляем одну
     uniq, keys = [], set()
     for j in jobs:
-        key = (j["title"].lower(), j["company"].lower())
-        if key not in keys:
+        key, mk = dedupe_key(j), j.get("match_key")
+        if key not in keys and (not mk or mk not in keys):
             keys.add(key)
+            if mk:
+                keys.add(mk)
             uniq.append(j)
     jobs = uniq
     matched = [j for j in jobs if j["first_seen"] == today.isoformat()]
