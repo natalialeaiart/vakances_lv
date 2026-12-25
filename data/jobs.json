@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24 09:29",
- "today": "2026-12-24",
+ "updated": "2026-12-25 09:43",
+ "today": "2026-12-25",
  "archive_days": 30,
  "source_counts": {
-  "cv.lv": 1612,
-  "cvmarket.lv": 2069,
-  "ss.lv": 190,
-  "megadarbs.lv": 1094,
-  "prakse.lv": 129,
-  "nva.gov.lv": 1084
+  "cv.lv": 1547,
+  "cvmarket.lv": 2017,
+  "ss.lv": 182,
+  "megadarbs.lv": 1085,
+  "prakse.lv": 125,
+  "nva.gov.lv": 1075
  },
  "groups": [
   {
@@ -41,6 +41,54 @@
   }
  ],
  "jobs": [
+  {
+   "id": "ss-53278112",
+   "title": "Viesnīcas nakts administrātors no 1300€. Aicinām pievienoties mūsu komandai par vies",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/cllln.html",
+   "company": "Dodo Hotels SIA",
+   "location": "Rīga, centrs",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-24",
+   "profession": "Administrators",
+   "first_seen": "2026-12-25",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-58416489",
+   "title": "Ищем ответственного и технически грамотного сотрудника для организации и контроля работы",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/personnel-manager/bhefck.html",
+   "company": "SIA Major auto",
+   "location": "Rīga, Rumbula",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-24",
+   "profession": "Personāla vadītājs",
+   "first_seen": "2026-12-25",
+   "groups": [
+    "hr"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-54156016",
+   "title": "Tik tok speciālista vakance. Obligāti jāprot filmēt ne tikai ar telefonu, bet arī ar dro",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/advertising-manager/edmfb.html",
+   "company": "Laimes lācis",
+   "location": "Rīga, Jugla",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-24",
+   "profession": "Reklāmas menedžeris",
+   "first_seen": "2026-12-25",
+   "groups": [
+    "marketing"
+   ],
+   "tags": []
+  },
   {
    "id": "cvm-1665637",
    "title": "Vadības asistente | Executive Assistant",
@@ -495,22 +543,6 @@
    "tags": []
   },
   {
-   "id": "prakse-177487",
-   "title": "Prakse - Mājaslapas adminstrātors/re",
-   "url": "https://www.prakse.lv/vacancy/177487/sia-quot-no-manis-quot/prakse-majaslapas-adminstrators-re",
-   "company": "SIA \"No Manis\"",
-   "location": "Rīga",
-   "description": "Internship",
-   "source": "Prakse.lv",
-   "posted": "2026-12-23",
-   "expires": "2027-01-22",
-   "first_seen": "2026-12-23",
-   "groups": [
-    "web"
-   ],
-   "tags": []
-  },
-  {
    "id": "prakse-177486",
    "title": "Mārketinga speciālists - praktikants",
    "url": "https://www.prakse.lv/vacancy/177486/enivo-sia/marketinga-specialists-praktikants",
@@ -535,7 +567,7 @@
    "description": "",
    "source": "CV.lv",
    "posted": "2026-12-22",
-   "expires": "2027-01-23",
+   "expires": "2027-01-24",
    "remote_type": "ON_SITE",
    "first_seen": "2026-12-23",
    "groups": [
@@ -1133,22 +1165,6 @@
    "tags": []
   },
   {
-   "id": "ss-57543807",
-   "title": "Ja Tev patīk darbs ar bērniem un vēlies būt daļa no sirsnīgas skolas vides, aicinām piev",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/assistant/dgxcl.html",
-   "company": "SIA Zaļa skola (sociāla...",
-   "location": "Rīga, Teika",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-12-21",
-   "profession": "Asistents",
-   "first_seen": "2026-12-22",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
    "id": "mega-13121",
    "title": "Zinātniskais asistents",
    "url": "https://megadarbs.lv/vakances/13121-zinatniskais-asistents-21",
@@ -1231,18 +1247,18 @@
    "tags": []
   },
   {
-   "id": "prakse-4956",
-   "title": "Mārketinga speciālists / Projektu vadītājs",
-   "url": "https://www.prakse.lv/vacancy/4956/ig-agents/marketinga-specialists-projektu-vaditajs",
-   "company": "IG Aģents",
-   "location": "Riga",
-   "description": "Internship",
-   "source": "Prakse.lv",
+   "id": "ss-57056639",
+   "title": "SIA \"Andi\" aicina darbā sekretāru (drīzāk biroja darbinieku), cilvēku, kurš patiešām vēl",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/secretary/gixox.html",
+   "company": "SIA Andi",
+   "location": "Rīga, Teika",
+   "description": "",
+   "source": "ss.lv",
    "posted": "2026-12-21",
-   "expires": "2026-12-24",
+   "profession": "Sekretārs",
    "first_seen": "2026-12-21",
    "groups": [
-    "marketing"
+    "admin"
    ],
    "tags": []
   },
@@ -1845,6 +1861,24 @@
    ]
   },
   {
+   "id": "cvm-1664996",
+   "title": "ATALGOJUMA SPECIĀLISTS Personāla vadības daļā",
+   "url": "https://www.cvmarket.lv/atalgojuma-specialists-personala-vadibas-dala-riga-paula-stradina-kliniska-universitates-slimnica-sia-1664996",
+   "company": "Paula Stradiņa klīniskā universitātes slimnīca, SIA",
+   "location": "Rīga / Hibrīddarbs",
+   "description": "",
+   "source": "CVMarket.lv",
+   "posted": "2026-12-18",
+   "expires": "",
+   "first_seen": "2026-12-18",
+   "groups": [
+    "hr"
+   ],
+   "tags": [
+    "hybrid"
+   ]
+  },
+  {
    "id": "cv-1692748",
    "title": "Klientu apkalpošanas speciālists/-e (ar latviešu valodas zināšanām)",
    "url": "https://www.cv.lv/lv/vacancy/1692748",
@@ -2037,38 +2071,6 @@
    "tags": []
   },
   {
-   "id": "ss-58396842",
-   "title": "Domofonu uzstādīšanas un apkalpošanas uzņēmums meklē biroja darbinieku. Pienākumos i",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/edcoi.html",
-   "company": "SIA Vizit",
-   "location": "Rīga, centrs",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-12-17",
-   "profession": "Administrators",
-   "first_seen": "2026-12-18",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-57418248",
-   "title": "Padel centra administrators / recepcijas darbinieks Atalgojums: 6, 00 - 6, 90 eur/stund",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/bgblmb.html",
-   "company": "Mypadel",
-   "location": "Rīga, Zolitūde",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-12-17",
-   "profession": "Administrators",
-   "first_seen": "2026-12-18",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
    "id": "mega-13018",
    "title": "Pārvaldes sekretārs",
    "url": "https://megadarbs.lv/vakances/13018-parvaldes-sekretars",
@@ -2216,24 +2218,6 @@
     "admin"
    ],
    "tags": []
-  },
-  {
-   "id": "cvm-1665261",
-   "title": "ATALGOJUMA SPECIĀLISTS Personāla vadības daļā",
-   "url": "https://www.cvmarket.lv/atalgojuma-specialists-personala-vadibas-dala-riga-paula-stradina-kliniska-universitates-slimnica-sia-1665261",
-   "company": "Paula Stradiņa klīniskā universitātes slimnīca, SIA",
-   "location": "Rīga / Hibrīddarbs",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-12-17",
-   "expires": "",
-   "first_seen": "2026-12-17",
-   "groups": [
-    "hr"
-   ],
-   "tags": [
-    "hybrid"
-   ]
   },
   {
    "id": "cvm-1665259",
@@ -3910,22 +3894,6 @@
    "tags": []
   },
   {
-   "id": "prakse-177403",
-   "title": "Prakse Digitālo projektu un attīstības vadības jomā",
-   "url": "https://www.prakse.lv/vacancy/177403/izdevnieciba-rigas-vilni-sia/prakse-digitalo-projektu-un-attistibas-vadibas-joma",
-   "company": "IZDEVNIECĪBA RĪGAS VIĻŅI, SIA",
-   "location": "Rīga",
-   "description": "Internship",
-   "source": "Prakse.lv",
-   "posted": "2026-12-14",
-   "expires": "2026-12-24",
-   "first_seen": "2026-12-14",
-   "groups": [
-    "marketing"
-   ],
-   "tags": []
-  },
-  {
    "id": "cv-1691347",
    "title": "E-komercijas projektu vadītājs/-a",
    "url": "https://www.cv.lv/lv/vacancy/1691347",
@@ -4297,7 +4265,7 @@
    "location": "Rīga / Attālināti",
    "description": "",
    "source": "CVMarket.lv",
-   "posted": "2026-12-13",
+   "posted": "2026-12-11",
    "expires": "",
    "first_seen": "2026-12-13",
    "groups": [],
@@ -6826,24 +6794,6 @@
    "tags": []
   },
   {
-   "id": "mega-12486",
-   "title": "Radiologa asistents",
-   "url": "https://megadarbs.lv/vakances/12486-radiologa-asistents-6",
-   "company": "Valsts SIA \"Traumatoloģijas un ortopēdijas slimnīca\"",
-   "location": "Rīga",
-   "description": "",
-   "source": "Megadarbs.lv",
-   "posted": "2026-12-03",
-   "remote_type": "ON_SITE",
-   "match_key": "radiologa asistents|rīga",
-   "expires": "2027-02-01",
-   "first_seen": "2026-12-03",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
    "id": "nva-261203-80",
    "title": "Tiesas SEKRETĀRS",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471900202",
@@ -7613,22 +7563,6 @@
    ]
   },
   {
-   "id": "cvm-1663553",
-   "title": "Senior Performance Creative Designer",
-   "url": "https://www.cvmarket.lv/senior-performance-creative-designer-riga-nutrameg-sia-1663553",
-   "company": "Nutrameg, SIA",
-   "location": "Rīga / Attālināti",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-26",
-   "first_seen": "2026-11-30",
-   "groups": [],
-   "tags": [
-    "full_remote"
-   ]
-  },
-  {
    "id": "cvm-1663840",
    "title": "Videonovērošanas inspektors/-e",
    "url": "https://www.cvmarket.lv/videonoverosanas-inspektors-e-riga-starptautiska-lidosta-riga-vas-1663840",
@@ -8287,256 +8221,6 @@
    "posted": "2026-11-25",
    "expires": "2026-12-26",
    "first_seen": "2026-11-25",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1663537",
-   "title": "Preču kategoriju vadītāja asistents/-e (uz noteiktu laiku)",
-   "url": "https://www.cvmarket.lv/precu-kategoriju-vaditaja-asistents-e-uz-noteiktu-laiku-riga-maxima-1663537",
-   "company": "MAXIMA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-24",
-   "expires": "",
-   "first_seen": "2026-11-25",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1663505",
-   "title": "Mārketinga asistents/-e",
-   "url": "https://www.cvmarket.lv/marketinga-asistents-e-riga-bajtellv-sia-1663505",
-   "company": "BAJTEL.LV, SIA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-25",
-   "first_seen": "2026-11-25",
-   "groups": [
-    "marketing",
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1684937",
-   "title": "Mārketinga un komunikācijas nodaļas vadītājs/-a",
-   "url": "https://www.cv.lv/lv/vacancy/1684937",
-   "company": "Eiro Personāls klients",
-   "location": "Rīga",
-   "description": "AS “Rīgas namu pārvaldnieks” aicina komandai pievienoties stratēģiski domājošu, uz rezultātu orientētu mārketinga un komunikācijas vadītāju, kurš/-a spēj apvienot datos balstītu mārketingu, klientu pieredzes attīstību un efektīvu komunikāciju. Šajā amatā Tev būs iespēja attīstīt vienu no Latvijas…",
-   "source": "CV.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-24",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-25",
-   "groups": [
-    "marketing"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1684689",
-   "title": "Būvniecības projektu vadītāja asistents",
-   "url": "https://www.cv.lv/lv/vacancy/1684689",
-   "company": "SIA ONE Development",
-   "location": "Rīga",
-   "description": "Augstākā vai nepabeigta augstākā izglītība, vēlams būvniecībā, inženierzinātnēs, arhitektūrā vai citā saistītā jomā; Zināšanas par būvniecību reglamentējošiem normatīvajiem aktiem un būvniecības procesa gaitu; Zināšanas par būvniecības digitālajām sistēmām (BIS, EDLUS, VEDLUB) Pozitīva attieksme,…",
-   "source": "CV.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-24",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-25",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1684806",
-   "title": "E-Komercijas projektu vadītājs/-a",
-   "url": "https://www.cv.lv/lv/vacancy/1684806",
-   "company": "Baltijas Elektro Sabiedrība SIA",
-   "location": "Rīga",
-   "description": "Baltijas Elektro Sabiedrība, Würth grupas uzņēmums, aicina komandā e-komercijas projektu vadītāju, kurš/-a plānos un īstenos e-veikala attīstību, veicinās klientu iesaisti un uzlabos digitālās pārdošanas rezultātus. Šajā amatā apvienosi e-komercijas attīstības plānošanu ar praktisku projektu…",
-   "source": "CV.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-24",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-25",
-   "groups": [
-    "web"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1684144",
-   "title": "Projekta asistents/-e / tehniskais koordinators/-e",
-   "url": "https://www.cv.lv/lv/vacancy/1684144",
-   "company": "Ditra SSC SIA",
-   "location": "Rīga",
-   "description": "Obligāta praktiska pieredze darbā ar BIS un izpilddokumentāciju Izpratne par būvniecības procesiem; spēja lasīt rasējumus un tehnisko dokumentāciju Prasme izmantot MI rīkus kvalitatīvai dokumentu sagatavošanai un informācijas apstrādei Vēlama tehniskā izglītība un pieredze būvdarbu vai projektu…",
-   "source": "CV.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-24",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-25",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1684749",
-   "title": "AML analītiķa asistents/-e",
-   "url": "https://www.cv.lv/lv/vacancy/1684749",
-   "company": "BALTENT SIA",
-   "location": "Rīga",
-   "description": "SIA BALTENT ir komercsabiedrība, kas darbojas kā licencēts azartspēļu organizētājs Latvijas Republikā. Uzņēmums nodrošina azartspēļu pakalpojumu sniegšanu, ievērojot Latvijas Republikā spēkā esošo normatīvo aktu prasības un augstus atbildīgas uzņēmējdarbības standartus. SIA BALTENT īpašu uzmanību…",
-   "source": "CV.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-24",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-25",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1684662",
-   "title": "Administrators/-e",
-   "url": "https://www.cv.lv/lv/vacancy/1684662",
-   "company": "Baltic Padel SIA",
-   "location": "Rīga",
-   "description": "Alga 8,5 eur bruto/stundā.",
-   "source": "CV.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-24",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-25",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cv-1684581",
-   "title": "Transporta koordinators/-e",
-   "url": "https://www.cv.lv/lv/vacancy/1684581",
-   "company": "HEAD SIA",
-   "location": "Rīga",
-   "description": "Transporta uzņēmums SIA HEAD konkursa kārtībā aicina darbā: TRANSPORTA KOORDINATORU/-I Darba pienākumi: Starptautisko kravu pārvadājumu organizēšana un koordinēšana; Transporta kustības kontrole saskaņā ar norādīto maršrutu; Iekraušanās/izkraušanās procesa uzraudzība; Dažādu atskaišu sagatavošana…",
-   "source": "CV.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-24",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-11-24",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1663463",
-   "title": "Klientu apkalpošanas speciālists/-e (mobilais/-ā darbinieks/-ce)",
-   "url": "https://www.cvmarket.lv/klientu-apkalposanas-specialists-e-mobilais-a-darbinieks-ce-riga-e-lats-sia-1663463",
-   "company": "E LATS, SIA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-25",
-   "first_seen": "2026-11-24",
-   "groups": [
-    "support"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1663414",
-   "title": "Administrators/-e palešu nodaļā",
-   "url": "https://www.cvmarket.lv/administrators-e-palesu-nodala-riga-kreiss-sia-1663414",
-   "company": "Kreiss, SIA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-24",
-   "expires": "",
-   "first_seen": "2026-11-24",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1663370",
-   "title": "Projekta asistents/-e / tehniskais koordinators/-e",
-   "url": "https://www.cvmarket.lv/projekta-asistents-e-tehniskais-koordinators-e-riga-ditra-ssc-sia-1663370",
-   "company": "Ditra ssc, SIA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-24",
-   "first_seen": "2026-11-24",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1663381",
-   "title": "Lietvedis/-e",
-   "url": "https://www.cvmarket.lv/lietvedis-e-riga-gaso-as-1663381",
-   "company": "Gaso, AS",
-   "location": "Rīga / Hibrīddarbs",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-24",
-   "expires": "",
-   "first_seen": "2026-11-24",
-   "groups": [
-    "admin"
-   ],
-   "tags": [
-    "hybrid"
-   ]
-  },
-  {
-   "id": "cvm-1663404",
-   "title": "Klientu apkalpošanas speciālists/-e \"Olympic Casino\" Rīgā, A.Dombrovska ielā 23 (0,5 slodze)",
-   "url": "https://www.cvmarket.lv/klientu-apkalposanas-specialists-e-olympic-casino-riga-adombrovska-iela-23-05-slodze-riga-olympic-casino-latvia-sia-1663404",
-   "company": "Olympic Casino Latvia, SIA",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-24",
-   "first_seen": "2026-11-24",
-   "groups": [
-    "support"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1663499",
-   "title": "Viesnīcas administrators/-e",
-   "url": "https://www.cvmarket.lv/viesnicas-administrators-e-riga-sia-spv-ridzene-1663499",
-   "company": "SIA SPV Rīdzene",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-11-24",
-   "expires": "2026-12-25",
-   "first_seen": "2026-11-24",
    "groups": [
     "admin"
    ],
