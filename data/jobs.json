@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29 10:24",
- "today": "2026-12-29",
+ "updated": "2026-12-30 09:59",
+ "today": "2026-12-30",
  "archive_days": 30,
  "source_counts": {
-  "cv.lv": 1424,
-  "cvmarket.lv": 2027,
-  "ss.lv": 145,
-  "megadarbs.lv": 1039,
-  "prakse.lv": 114,
-  "nva.gov.lv": 1029
+  "cv.lv": 1456,
+  "cvmarket.lv": 2035,
+  "ss.lv": 148,
+  "megadarbs.lv": 1037,
+  "prakse.lv": 113,
+  "nva.gov.lv": 1027
  },
  "groups": [
   {
@@ -42,29 +42,253 @@
  ],
  "jobs": [
   {
-   "id": "cv-1694816",
-   "title": "Būvdarbu vadītāja/-as asistents/-e",
-   "url": "https://www.cv.lv/lv/vacancy/1694816",
-   "company": "WorkingDay Latvia",
+   "id": "cvm-1665904",
+   "title": "Biroja un klientu servisa administrators/-e",
+   "url": "https://www.cvmarket.lv/biroja-un-klientu-servisa-administrators-e-riga-drogas-as-1665904",
+   "company": "Drogas, AS",
    "location": "Rīga",
    "description": "",
-   "source": "CV.lv",
-   "posted": "2026-12-29",
-   "expires": "2027-01-29",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-12-29",
+   "source": "CVMarket.lv",
+   "posted": "2026-12-30",
+   "expires": "",
+   "first_seen": "2026-12-30",
    "groups": [
     "admin"
    ],
    "tags": []
   },
   {
-   "id": "cv-1694811",
-   "title": "Klīnikas administrators / administratore",
-   "url": "https://www.cv.lv/lv/vacancy/1694811",
-   "company": "Grand Medical",
+   "id": "cvm-1665887",
+   "title": "Biznesa klientu apkalpošanas nodaļas speciālists/-e",
+   "url": "https://www.cvmarket.lv/biznesa-klientu-apkalposanas-nodalas-specialists-e-riga-ikea-latvija-1665887",
+   "company": "IKEA Latvija",
    "location": "Rīga",
-   "description": "• Vēlama pieredze administratīvā darbā vai klientu apkalpošanā. Īpaši novērtēsim pieredzi ārstniecības iestādes reģistratūrā. • Labas latviešu valodas zināšanas mutvārdos un rakstos. Svešvalodu zināšanas noderēs, lai palīdzētu pacientiem, kuriem ir grūtības sazināties latviski, pieteikties vizītei…",
+   "description": "",
+   "source": "CVMarket.lv",
+   "posted": "2026-12-30",
+   "expires": "",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "support"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cvm-1665623",
+   "title": "Klientu apkalpošanas speciālists/-e",
+   "url": "https://www.cvmarket.lv/klientu-apkalposanas-specialists-e-riga-as-protezesanas-un-ortopedijas-centrs-1665623",
+   "company": "AS \"Protezēšanas un Ortopēdijas centrs\"",
+   "location": "Rīga",
+   "description": "",
+   "source": "CVMarket.lv",
+   "posted": "2026-12-30",
+   "expires": "",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "support"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-56816247",
+   "title": "SIA “Kviller” (materiāli celtniecībai un reklāmai) aicina darbā menedžeri. Atalgojums",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/manager/cxpxo.html",
+   "company": "Kviller",
+   "location": "Rīga, centrs",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-30",
+   "profession": "Menedžeris",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "marketing"
+   ],
+   "tags": []
+  },
+  {
+   "id": "prakse-177131",
+   "title": "Satura veidotājs - Mārketinga prakse - Prakse no mājām",
+   "url": "https://www.prakse.lv/vacancy/177131/sia-ab-grupa/satura-veidotajs-marketinga-prakse-prakse-no-majam",
+   "company": "SIA Ab Grupa",
+   "location": "Rīga",
+   "description": "Internship",
+   "source": "Prakse.lv",
+   "posted": "2026-12-30",
+   "expires": "2027-01-29",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "ai",
+    "marketing"
+   ],
+   "tags": [
+    "full_remote"
+   ]
+  },
+  {
+   "id": "prakse-175534",
+   "title": "Mārketinga projektu asistents - Prakse no mājām",
+   "url": "https://www.prakse.lv/vacancy/175534/sia-ab-grupa/marketinga-projektu-asistents-prakse-no-majam",
+   "company": "SIA Ab Grupa",
+   "location": "Rīga",
+   "description": "Internship",
+   "source": "Prakse.lv",
+   "posted": "2026-12-30",
+   "expires": "2027-01-29",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "marketing",
+    "admin"
+   ],
+   "tags": [
+    "full_remote"
+   ]
+  },
+  {
+   "id": "cv-1694987",
+   "title": "Starptautiskās pārdošanas menedžeris/-e (biznesa un mākslīgā intelekta risinājumi)",
+   "url": "https://www.cv.lv/lv/vacancy/1694987",
+   "company": "Elva Baltic SIA",
+   "location": "Rīga",
+   "description": "Tavs uzdevums ir piesaistīt jaunus klientus, un viss sākas ar labu sarunu. Tu piedāvāsi biznesa vadības, automatizācijas un personāla pārvaldības risinājumus. Mākslīgais intelekts tajos ne tikai palīdz cilvēkam – noteiktus ikdienas procesus tas vada pilnīgi patstāvīgi. atrast potenciālos klientus…",
+   "source": "CV.lv",
+   "posted": "2026-12-29",
+   "expires": "2027-01-29",
+   "remote_type": "HYBRID",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "ai"
+   ],
+   "tags": [
+    "hybrid"
+   ]
+  },
+  {
+   "id": "cv-1694940",
+   "title": "Transporta koordinators/-e",
+   "url": "https://www.cv.lv/lv/vacancy/1694940",
+   "company": "HEAD SIA",
+   "location": "Rīga",
+   "description": "Transporta uzņēmums SIA HEAD konkursa kārtībā aicina darbā: TRANSPORTA KOORDINATORU/-I Darba pienākumi: Starptautisko kravu pārvadājumu organizēšana un koordinēšana; Transporta kustības kontrole saskaņā ar norādīto maršrutu; Iekraušanās/izkraušanās procesa uzraudzība; Dažādu atskaišu sagatavošana…",
+   "source": "CV.lv",
+   "posted": "2026-12-29",
+   "expires": "2027-01-29",
+   "remote_type": "ON_SITE",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cv-1694915",
+   "title": "Biroja un klientu servisa administrators/-e",
+   "url": "https://www.cv.lv/lv/vacancy/1694915",
+   "company": "Drogas AS",
+   "location": "Rīga",
+   "description": "Atalgojums no 1300 euro mēnesī (Bruto)",
+   "source": "CV.lv",
+   "posted": "2026-12-29",
+   "expires": "2027-01-12",
+   "remote_type": "ON_SITE",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cv-1694886",
+   "title": "Biznesa klientu apkalpošanas nodaļas speciālists/-e",
+   "url": "https://www.cv.lv/lv/vacancy/1694886",
+   "company": "IKEA",
+   "location": "Rīga",
+   "description": "",
+   "source": "CV.lv",
+   "posted": "2026-12-29",
+   "expires": "2027-01-12",
+   "remote_type": "ON_SITE",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "support"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cv-1694617",
+   "title": "Product / Brand manager",
+   "url": "https://www.cv.lv/lv/vacancy/1694617",
+   "company": "UAB Wise Trading Group",
+   "location": "Rīga",
+   "description": "Prasības kandidātiem Pieredze darbā ar pārtikas mazumtirdzniecības tīkliem Pieredze mārketinga akciju plānošanā un īstenošanā Ļoti labas latviešu un angļu valodas zināšanas (mutiski un rakstiski) Entuziasms, čaklums un atbildīga attieksme pret darbu Spēja ātri orientēties situācijā un viegli veidot…",
+   "source": "CV.lv",
+   "posted": "2026-12-29",
+   "expires": "2027-01-29",
+   "remote_type": "ON_SITE",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "marketing"
+   ],
+   "tags": []
+  },
+  {
+   "id": "ss-56888261",
+   "title": "Meklējam sociālo tīklu entuziastu. Esam perspektīvs būvniecības uzņēmums un meklējam c",
+   "url": "https://www.ss.lv/msg/lv/work/are-required/advertising-manager/bjbfic.html",
+   "company": "SIA Zb construction",
+   "location": "Rīga, Ķengarags",
+   "description": "",
+   "source": "ss.lv",
+   "posted": "2026-12-29",
+   "profession": "Reklāmas menedžeris",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "marketing"
+   ],
+   "tags": []
+  },
+  {
+   "id": "mega-13320",
+   "title": "Biroja administrators",
+   "url": "https://megadarbs.lv/vakances/13320-biroja-administrators-3",
+   "company": "Rīgas sporta skola “Rīdzene”",
+   "location": "Rīga",
+   "description": "",
+   "source": "Megadarbs.lv",
+   "posted": "2026-12-29",
+   "remote_type": "ON_SITE",
+   "match_key": "biroja administrators|rīga",
+   "expires": "2027-01-13",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "admin"
+   ],
+   "tags": []
+  },
+  {
+   "id": "mega-13330",
+   "title": "Personāla speciālists",
+   "url": "https://megadarbs.lv/vakances/13330-personala-specialists-31",
+   "company": "Valsts robežsardze",
+   "location": "Rīga",
+   "description": "",
+   "source": "Megadarbs.lv",
+   "posted": "2026-12-29",
+   "remote_type": "ON_SITE",
+   "match_key": "personāla speciālists|rīga",
+   "expires": "2026-12-31",
+   "first_seen": "2026-12-30",
+   "groups": [
+    "hr"
+   ],
+   "tags": []
+  },
+  {
+   "id": "cv-1694816",
+   "title": "Būvdarbu vadītāja/-as asistents/-e",
+   "url": "https://www.cv.lv/lv/vacancy/1694816",
+   "company": "WorkingDay Latvia",
+   "location": "Rīga",
+   "description": "",
    "source": "CV.lv",
    "posted": "2026-12-29",
    "expires": "2027-01-29",
@@ -712,22 +936,6 @@
    "tags": []
   },
   {
-   "id": "cvm-1665716",
-   "title": "Group Product Manager (Commercial Property)",
-   "url": "https://www.cvmarket.lv/group-product-manager-commercial-property-darbs-no-majam-balcia-insurance-se-1665716",
-   "company": "Balcia Insurance, SE",
-   "location": "Darbs no mājām",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-12-26",
-   "expires": "",
-   "first_seen": "2026-12-26",
-   "groups": [],
-   "tags": [
-    "full_remote"
-   ]
-  },
-  {
    "id": "cvm-1665713",
    "title": "Application Security Architect + AI (basic)",
    "url": "https://www.cvmarket.lv/application-security-architect-ai-basic-riga-epam-systems-sia-1665713",
@@ -1065,24 +1273,6 @@
    "tags": []
   },
   {
-   "id": "mega-13235",
-   "title": "Personāla speciālists",
-   "url": "https://megadarbs.lv/vakances/13235-personala-specialists-27",
-   "company": "Veselības inspekcija",
-   "location": "Rīga",
-   "description": "",
-   "source": "Megadarbs.lv",
-   "posted": "2026-12-23",
-   "remote_type": "ON_SITE",
-   "match_key": "personāla speciālists|rīga",
-   "expires": "2026-12-31",
-   "first_seen": "2026-12-24",
-   "groups": [
-    "hr"
-   ],
-   "tags": []
-  },
-  {
    "id": "mega-13248",
    "title": "Vecākais lietvedis",
    "url": "https://megadarbs.lv/vakances/13248-vecakais-lietvedis-13",
@@ -1093,23 +1283,7 @@
    "posted": "2026-12-23",
    "remote_type": "ON_SITE",
    "match_key": "vecākais lietvedis|rīga",
-   "expires": "2027-01-08",
-   "first_seen": "2026-12-24",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-56920410",
-   "title": "Veselības centrs \"Možums\" aicina pievienoties komandai klientu un pacientu reģistratoru.",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/giolh.html",
-   "company": "Veselības centrs Možums",
-   "location": "Rīga, centrs",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-12-22",
-   "profession": "Administrators",
+   "expires": "2027-01-01",
    "first_seen": "2026-12-24",
    "groups": [
     "admin"
@@ -1145,22 +1319,6 @@
    "posted": "2026-12-22",
    "profession": "Administrators",
    "first_seen": "2026-12-24",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "cvm-1665534",
-   "title": "Biroja un klientu servisa administrators/-e",
-   "url": "https://www.cvmarket.lv/biroja-un-klientu-servisa-administrators-e-riga-drogas-as-1665534",
-   "company": "Drogas, AS",
-   "location": "Rīga",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-12-23",
-   "expires": "2027-01-01",
-   "first_seen": "2026-12-23",
    "groups": [
     "admin"
    ],
@@ -1279,22 +1437,6 @@
    "tags": []
   },
   {
-   "id": "cvm-1665607",
-   "title": "Supply Chain Specialist (part-time)",
-   "url": "https://www.cvmarket.lv/supply-chain-specialist-part-time-darbs-no-majam-allnex-latvia-sia-1665607",
-   "company": "Allnex Latvia, SIA",
-   "location": "Darbs no mājām",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-12-23",
-   "expires": "",
-   "first_seen": "2026-12-23",
-   "groups": [],
-   "tags": [
-    "full_remote"
-   ]
-  },
-  {
    "id": "cv-1693914",
    "title": "E-komercijas klientu atbalsta speciālists/-e | SEB, Rīga",
    "url": "https://www.cv.lv/lv/vacancy/1693914",
@@ -1303,7 +1445,7 @@
    "description": "",
    "source": "CV.lv",
    "posted": "2026-12-22",
-   "expires": "2027-01-28",
+   "expires": "2027-01-29",
    "remote_type": "ON_SITE",
    "first_seen": "2026-12-23",
    "groups": [
@@ -2186,22 +2328,6 @@
    "tags": []
   },
   {
-   "id": "cvm-1665189",
-   "title": "Group Product Manager (Private Property and speciality insurance products)",
-   "url": "https://www.cvmarket.lv/group-product-manager-private-property-and-speciality-insurance-products-darbs-no-majam-balcia-insurance-se-1665189",
-   "company": "Balcia Insurance, SE",
-   "location": "Darbs no mājām",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-12-19",
-   "expires": "",
-   "first_seen": "2026-12-19",
-   "groups": [],
-   "tags": [
-    "full_remote"
-   ]
-  },
-  {
    "id": "cv-1693209",
    "title": "Jūrnieku mācību koordinators/-e",
    "url": "https://www.cv.lv/lv/vacancy/1693209",
@@ -2416,6 +2542,22 @@
     "admin"
    ],
    "tags": []
+  },
+  {
+   "id": "cvm-1665189",
+   "title": "Group Product Manager (Private Property and speciality insurance products)",
+   "url": "https://www.cvmarket.lv/group-product-manager-private-property-and-speciality-insurance-products-darbs-no-majam-balcia-insurance-se-1665189",
+   "company": "Balcia Insurance, SE",
+   "location": "Darbs no mājām",
+   "description": "",
+   "source": "CVMarket.lv",
+   "posted": "2026-12-16",
+   "expires": "",
+   "first_seen": "2026-12-19",
+   "groups": [],
+   "tags": [
+    "full_remote"
+   ]
   },
   {
    "id": "cv-1691740",
@@ -2656,22 +2798,6 @@
    "posted": "2026-12-17",
    "expires": "2027-01-17",
    "remote_type": "ON_SITE",
-   "first_seen": "2026-12-18",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-58397581",
-   "title": "Meklējam administratori ar pieredzi kafeinīcā Šašliks Nr. 1, maiņas darbs. darba pienā",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/administrator/hnnni.html",
-   "company": "Rp U26 Šašliks Nr. 1",
-   "location": "Rīga, Pļavnieki",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-12-17",
-   "profession": "Administrators",
    "first_seen": "2026-12-18",
    "groups": [
     "admin"
@@ -3164,24 +3290,6 @@
    "remote_type": "ON_SITE",
    "match_key": "datortīkla uzturēšanas administrators|rīga",
    "expires": "2027-01-15",
-   "first_seen": "2026-12-16",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "mega-12939",
-   "title": "Biroja administrators",
-   "url": "https://megadarbs.lv/vakances/12939-biroja-administrators-2",
-   "company": "Rīgas valstspilsētas pašvaldības iestāde \"Ziemeļrīgas kultūras apvienība\"",
-   "location": "Rīga",
-   "description": "",
-   "source": "Megadarbs.lv",
-   "posted": "2026-12-15",
-   "remote_type": "ON_SITE",
-   "match_key": "biroja administrators|rīga",
-   "expires": "2027-01-04",
    "first_seen": "2026-12-16",
    "groups": [
     "admin"
@@ -3863,23 +3971,6 @@
    "tags": []
   },
   {
-   "id": "cv-1691181",
-   "title": "Autosalona administrators/-e VW Lidosta",
-   "url": "https://www.cv.lv/lv/vacancy/1691181",
-   "company": "MOLLER AUTO",
-   "location": "Rīga",
-   "description": "laipna klientu sagaidīšana Volkswagen dīlera centrā klientu konsultēšana klātienē, kā arī ienākošo zvanu administrēšana ienākošās un izejošās informācijas koordinēšana kases darba organizēšana saimniecības darbu koordinēšana dažādu atskaišu un pārskatu sagatavošana iepriekšējo pieredzi un vēlmi…",
-   "source": "CV.lv",
-   "posted": "2026-12-14",
-   "expires": "2026-12-29",
-   "remote_type": "ON_SITE",
-   "first_seen": "2026-12-14",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
    "id": "cv-1691178",
    "title": "Klientu apkalpošanas un pakalpojumu piegādes direktors/-e",
    "url": "https://www.cv.lv/lv/vacancy/1691178",
@@ -4380,25 +4471,6 @@
    "tags": []
   },
   {
-   "id": "cv-1691324",
-   "title": "Mārketinga projektu vadītājs/-a",
-   "url": "https://www.cv.lv/lv/vacancy/1691324",
-   "company": "Infinitum Agency SIA",
-   "location": "Rīga",
-   "description": "Aicinām mūsu komandai pievienoties Projektu vadītāju! Infinitum ir digitālā mārketinga aģentūra ar 10+ gadu pieredzi nozarē. Strādājam ar plašu klientu loku dažādās industrijās un mērķa tirgos. Darbs pieredzējušas un saliedētas komandas sastāvā ar mērķi sasniegt klientu rezultātu. Ko Tu darīsi?…",
-   "source": "CV.lv",
-   "posted": "2026-12-14",
-   "expires": "2026-12-29",
-   "remote_type": "HYBRID",
-   "first_seen": "2026-12-14",
-   "groups": [
-    "marketing"
-   ],
-   "tags": [
-    "hybrid"
-   ]
-  },
-  {
    "id": "cv-1691276",
    "title": "Recruiter",
    "url": "https://www.cv.lv/lv/vacancy/1691276",
@@ -4541,7 +4613,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-12-14",
-   "expires": "",
+   "expires": "2027-01-04",
    "first_seen": "2026-12-14",
    "groups": [
     "hr"
@@ -4575,7 +4647,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-12-14",
-   "expires": "",
+   "expires": "2027-01-04",
    "first_seen": "2026-12-14",
    "groups": [
     "support"
@@ -5566,7 +5638,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-12-09",
-   "expires": "",
+   "expires": "2027-01-04",
    "first_seen": "2026-12-10",
    "groups": [
     "marketing",
@@ -6478,22 +6550,6 @@
    ]
   },
   {
-   "id": "cvm-1664113",
-   "title": "Solutions Architect- Application Modernization",
-   "url": "https://www.cvmarket.lv/solutions-architect-application-modernization-darbs-no-majam-cabot-latvia-sia-1664113",
-   "company": "Cabot Latvia, SIA",
-   "location": "Darbs no mājām",
-   "description": "",
-   "source": "CVMarket.lv",
-   "posted": "2026-12-05",
-   "expires": "2027-01-02",
-   "first_seen": "2026-12-05",
-   "groups": [],
-   "tags": [
-    "full_remote"
-   ]
-  },
-  {
    "id": "cvm-1663945",
    "title": "Total Rewards Partner",
    "url": "https://www.cvmarket.lv/total-rewards-partner-darbs-no-majam-cabot-latvia-sia-1663945",
@@ -6518,7 +6574,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-12-04",
-   "expires": "",
+   "expires": "2027-01-04",
    "first_seen": "2026-12-05",
    "groups": [
     "hr"
@@ -6534,7 +6590,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-12-04",
-   "expires": "",
+   "expires": "2027-01-04",
    "first_seen": "2026-12-05",
    "groups": [
     "support"
@@ -6550,7 +6606,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-12-04",
-   "expires": "",
+   "expires": "2027-01-04",
    "first_seen": "2026-12-05",
    "groups": [
     "marketing"
@@ -6568,7 +6624,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-12-04",
-   "expires": "",
+   "expires": "2027-01-04",
    "first_seen": "2026-12-05",
    "groups": [
     "support"
@@ -6842,7 +6898,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-12-04",
-   "expires": "",
+   "expires": "2027-01-04",
    "first_seen": "2026-12-05",
    "groups": [
     "admin"
@@ -6892,7 +6948,7 @@
    "description": "",
    "source": "CVMarket.lv",
    "posted": "2026-12-04",
-   "expires": "",
+   "expires": "2027-01-04",
    "first_seen": "2026-12-05",
    "groups": [
     "support"
@@ -7674,22 +7730,6 @@
    "source": "ss.lv",
    "posted": "2026-12-01",
    "profession": "Sekretārs",
-   "first_seen": "2026-12-01",
-   "groups": [
-    "admin"
-   ],
-   "tags": []
-  },
-  {
-   "id": "ss-58345652",
-   "title": "Būvniecības uzņēmums aicina savai komandai pievienoties administrācijas speciālistu/-i (",
-   "url": "https://www.ss.lv/msg/lv/work/are-required/clerk/cdkjn.html",
-   "company": "SIA Mrg ceļi",
-   "location": "Ogre un raj., Ikšķile",
-   "description": "",
-   "source": "ss.lv",
-   "posted": "2026-12-01",
-   "profession": "Lietvedis",
    "first_seen": "2026-12-01",
    "groups": [
     "admin"
